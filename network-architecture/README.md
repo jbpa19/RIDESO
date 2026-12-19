@@ -55,9 +55,9 @@ See [addressing model](ip-addressing.md) for institutional address pools, centra
 
 ## Institutional network services / Servicios de red institucionales
 
-The participant's account (T1) identifies web servers, electronic mail and FTP at some nodes in addition to the previously described proxy, NAT and VoIP infrastructure. Specific site distribution, servers, software, versions, and dates are not yet established; the qualified scope for FTP is some nodes, not the entire network.
+The participant's account (T1) identifies Apache HTTP Server and Microsoft IIS for web services, Sendmail and Microsoft Exchange for electronic mail, and FTP at some nodes in addition to the previously described proxy, NAT and VoIP infrastructure. Specific site distribution, host platforms, versions, FTP software and dates are not yet established; the qualified scope for FTP is some nodes, not the entire network.
 
-El testimonio del participante (T1) identifica servidores web, correo electrónico y FTP en algunos nodos, además de la infraestructura de proxy, NAT y VoIP anteriormente descrita. Quedan pendientes la distribución por sede, equipos, programas, versiones y fechas; FTP se documenta únicamente para algunos nodos y no toda la red.
+El testimonio del participante (T1) identifica Apache HTTP Server y Microsoft IIS para servicios web, Sendmail y Microsoft Exchange para correo electrónico, y FTP en algunos nodos, además de la infraestructura de proxy, NAT y VoIP anteriormente descrita. Quedan pendientes la distribución por sede, plataformas anfitrionas, versiones, software de FTP y fechas; FTP se documenta únicamente para algunos nodos y no toda la red.
 
 See [institutional network services](network-services.md) for the historical service catalog. / Consultar [servicios de red institucionales](network-services.md) para el catálogo histórico de servicios.
 
