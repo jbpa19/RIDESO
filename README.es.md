@@ -12,7 +12,7 @@ José Bernardo Peña Arcila fue coordinador nacional (1995–2001) y, según su 
 
 ## Evolución de la conectividad
 
-La red combinó tecnologías de telecomunicaciones para interconectar los institutos y colegios universitarios. Según el testimonio técnico de Peña Arcila, el acceso a Internet comenzó mediante VSAT junto al Dr. Dumar Ramírez y pasó posteriormente a un enlace de CANTV. Las fechas y los detalles específicos de los enlaces permanecen pendientes de documentar. Su testimonio identifica routers Cisco 4500 en los enlaces principales y concentradores multiservicio Cisco MC3810 en los nodos institucionales, con integración VoIP y de centrales telefónicas mediante interfaces FXS/FXO.
+La red combinó tecnologías de telecomunicaciones para interconectar los institutos y colegios universitarios. Según el testimonio técnico de Peña Arcila, el acceso a Internet comenzó mediante VSAT junto al Dr. Dumar Ramírez y pasó posteriormente a un enlace de CANTV. Las fechas y los detalles específicos de los enlaces permanecen pendientes de documentar. Su testimonio identifica routers Cisco 4500 en los enlaces principales y concentradores multiservicio Cisco MC3810 en los nodos institucionales, con integración VoIP y de centrales telefónicas mediante interfaces FXS/FXO. Se utilizó RIP y enrutamiento estático, y se realizaron pruebas con BGP según su testimonio, sin establecer un despliegue operativo de BGP.
 
 ## Archivo histórico y técnico
 
@@ -22,6 +22,7 @@ La red combinó tecnologías de telecomunicaciones para interconectar los instit
 | [Liderazgo](leadership/founders.md) | Fundadores y colaboradores |
 | [Arquitectura WAN](network-architecture/README.md) | Base documental y diagrama conceptual |
 | [Integración de voz y centrales telefónicas](network-architecture/voice-integration.md) | Equipos Cisco y modelo funcional de telefonía |
+| [Arquitectura de enrutamiento](network-architecture/routing.md) | RIP, rutas estáticas y pruebas con BGP |
 | [Inventario de configuración](network-architecture/configuration-inventory.md) | Plantilla para recuperar las configuraciones históricas reales |
 | [Publicaciones y referencias](publications/references.md) | Fuentes académicas, registros profesionales y testimonios |
 
