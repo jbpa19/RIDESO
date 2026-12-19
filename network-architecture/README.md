@@ -4,7 +4,7 @@
 
 | Element / Elemento | Status / Estado |
 | --- | --- |
-| National educational WAN / WAN educativa nacional | Project scope reported for 25 institutions in the coordinator's CV (S3). / Alcance del proyecto registrado en su CV (S3). |
+| National educational WAN / WAN educativa nacional | 25 institutions in the coordinator's CV (S3); 25 institutional budget entries in 2001 and 28 named institutions in the 2008 proposal (S4). Neither count establishes simultaneous operational links. / 25 instituciones en el CV (S3); 25 entradas presupuestarias institucionales en 2001 y 28 instituciones enumeradas en la propuesta de 2008 (S4). Ninguna cifra acredita enlaces operativos simultáneos. |
 | Central RIU node / Nodo central de RIU | IUT de La Victoria, 2000–2001 (S1, PDF p. 5). |
 | Institutional connectivity / Conectividad institucional | Historical survey describes uneven Internet and local network availability across institutions (S1, PDF pp. 4–7). / El diagnóstico histórico muestra disponibilidad desigual. |
 | Proposed services / Servicios propuestos | Voice, video, data and institutional information integration (S1, PDF pp. 9, 15). / Voz, video, datos e integración de información institucional: objetivos de la propuesta, no prueba de despliegue. |
@@ -72,7 +72,7 @@ flowchart LR
     subgraph PROJECT["RIDESO / RIU — historical scope"]
         W["WAN initiative / Iniciativa WAN"]
         L["IUT La Victoria<br/>RIU central node / Nodo central<br/>2000–2001"]
-        I["25 institutions<br/>Planning scope / Alcance planificado"]
+        I["25 institutional budget entries / 2001<br/>28 institutions in proposal / 2008"]
         W -.-> L
         W -.-> I
     end
@@ -90,6 +90,10 @@ flowchart LR
     C["Institutional WAN / WAN institucional<br/>Mixed access technologies"] -.->|Distinct function / Función distinta| A
     C -.-> B
 ```
+
+## Institutional inventory / Inventario institucional
+
+The recovered 2008 Caracas conference paper identifies the 28 institutions and multiple campuses in its scope. See the [historical institutional inventory](institutional-inventory.md) for the list and the distinction between the 2001 budget, 2003 diagnostic and 2008 proposal. / La ponencia recuperada de Caracas de 2008 nombra las 28 instituciones y varias sedes de su ámbito. Consultar el [inventario institucional histórico](institutional-inventory.md) para el listado y la distinción entre el presupuesto de 2001, el diagnóstico de 2003 y la propuesta de 2008.
 
 ## Technical recovery / Recuperación técnica
 
