@@ -29,9 +29,9 @@ Fuente: T1. No se afirma que todas las instituciones utilizaran todas las tecnol
 
 ## Network equipment and telephony / Equipamiento e integración telefónica
 
-According to the first-person technical account (T1), principal network links used Cisco 4500 routers. Institutional nodes used Cisco MC3810 multiservice access concentrators equipped with FXS/FXO interfaces, integrating VoIP and institutional telephone exchanges (PBXs). The physical locations, quantities, IOS releases, port counts and circuit configurations remain pending.
+According to the first-person technical account (T1), principal network links used Cisco 4500 routers. Institutional nodes used Cisco MC3810 multiservice access concentrators equipped with FXS/FXO interfaces, integrating VoIP and institutional telephone exchanges (PBXs). Peña Arcila recalls Cisco IOS 12; exact per-device releases, hardware locations, quantities, port counts and circuit configurations remain pending.
 
-Según el testimonio técnico (T1), los enlaces principales empleaban routers Cisco 4500. Los nodos institucionales utilizaban concentradores multiservicio Cisco MC3810, con interfaces FXS/FXO para VoIP e integración con las centrales telefónicas (PBX) de las instituciones. Quedan pendientes ubicaciones, cantidades, versiones de IOS, número de puertos y configuración de circuitos.
+Según el testimonio técnico (T1), los enlaces principales empleaban routers Cisco 4500. Los nodos institucionales utilizaban concentradores multiservicio Cisco MC3810, con interfaces FXS/FXO para VoIP e integración con las centrales telefónicas (PBX) de las instituciones. Peña Arcila recuerda Cisco IOS 12; quedan pendientes las versiones específicas por equipo, ubicaciones, cantidades, número de puertos y configuraciones de circuitos.
 
 Cisco's historical product documentation (M1–M3) corroborates the equipment's technical capabilities, not the specific RIDESO installation. / La documentación histórica del fabricante (M1–M3) respalda las capacidades técnicas de los equipos, no su instalación específica en RIDESO.
 
@@ -44,6 +44,14 @@ According to the project participant's technical account (T1), RIDESO used RIP a
 Según el testimonio técnico (T1), RIDESO empleó RIP y enrutamiento estático y realizó pruebas con BGP. BGP se clasifica como experimental, no como protocolo de producción verificado. Se desconocen las versiones de RIP, configuraciones por nodo, rutas estáticas, vecinos BGP y fechas de pruebas.
 
 See the [routing model](routing.md) for the evidence and configuration recovery record. / Consultar el [modelo de enrutamiento](routing.md) para las evidencias y la ficha de recuperación de configuraciones.
+
+## IPv4 addressing and central nodes / Direccionamiento IPv4 y nodos centrales
+
+According to T1, the institutional address plan distributed separate private address groups from the 10.0.0.0 range to each institution, within the RFC 1918 10.0.0.0/8 private block. Public IPv4 addresses were confined to the central nodes at FUNDANDINA Caracas, FUNDANDINA San Cristóbal and IUT de La Victoria. Exact subnet allocations, prefix lengths, dates, public prefixes and Internet forwarding mechanisms remain undocumented.
+
+Según T1, el direccionamiento institucional distribuyó grupos de direcciones privadas del rango 10.0.0.0 a cada institución, dentro del bloque privado 10.0.0.0/8 de RFC 1918. Las direcciones IPv4 públicas se limitaban a los nodos centrales de FUNDANDINA Caracas, FUNDANDINA San Cristóbal y el IUT de La Victoria. Las subredes exactas, longitudes de prefijo, fechas, bloques públicos y mecanismos de salida a Internet permanecen pendientes de documentación.
+
+See [addressing model](ip-addressing.md) for the distinction between institutional address pools and central nodes. / Consultar [modelo de direccionamiento](ip-addressing.md) para distinguir los grupos institucionales y nodos centrales.
 
 ## Conceptual reconstruction / Reconstrucción conceptual
 
