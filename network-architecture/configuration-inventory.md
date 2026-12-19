@@ -31,6 +31,16 @@ Project-level recollections must not be copied into the node-specific record unl
 
 Manufacturer references: M1–M3 in the [bibliography](../publications/references.md). / Referencias técnicas del fabricante: M1–M3 en la bibliografía.
 
+## Project-level routing record / Registro de enrutamiento a nivel del proyecto
+
+| Method / Método | Reported status / Estado relatado | Pending / Pendiente |
+| --- | --- | --- |
+| RIP | Operational use / Uso operativo (T1) | Version, interfaces, networks, timers, redistribution and dates / Versión, interfaces, redes, temporizadores, redistribución y fechas |
+| Static routing / Enrutamiento estático | Operational use / Uso operativo (T1) | Prefixes, next hops, default routing and administrative distances / Prefijos, saltos siguientes, rutas por defecto y distancias administrativas |
+| BGP | Tests only; no verified production deployment / Pruebas; sin despliegue operativo verificado (T1) | Test topology, BGP version, ASN, peer roles, policies, objective, observations and dates / Topología de prueba, versión, ASN, vecinos, políticas, objetivo, observaciones y fechas |
+
+See [routing model](routing.md). Per-node configurations remain unverified. / Ver [modelo de enrutamiento](routing.md). Las configuraciones por nodo siguen sin verificar.
+
 ## Per-node record / Ficha por nodo
 
 Copy this template for each dated node or campus. / Copiar esta ficha para cada nodo o sede con fecha.
