@@ -49,7 +49,7 @@ See [routing model](routing.md). Per-node configurations remain unverified. / Ve
 | Cisco software / Software Cisco | IOS 12 (T1) | Exact release/train and per-device assignment / Versión y rama exactas y asignación por equipo |
 | Institutional private IPv4 / IPv4 privada institucional | Separate address groups from 10.0.0.0, within RFC 1918 10.0.0.0/8 (T1, R5) / Grupos separados procedentes de 10.0.0.0, dentro del bloque privado RFC 1918 | Subnet lengths, actual allocations, interface and WAN transit addressing / Longitudes de subred, asignaciones reales, direcciones de interfaces y tránsito WAN |
 | Public IPv4 / IPv4 pública | FUNDANDINA Caracas, FUNDANDINA San Cristóbal, IUT de La Victoria (T1) | Dates, assigned prefixes, provider and exact border configuration / Fechas, prefijos asignados, proveedor y configuración de borde |
-| Internet egress / Salida a Internet | Proxy servers in local nodes; NAT at central nodes (T1) / Servidores proxy en nodos locales; NAT en nodos centrales (T1) | Proxy software, OS, configuration and NAT mode; exact rules and dates / Software proxy, SO, configuración y modalidad NAT; reglas exactas y fechas |
+| Internet egress / Salida a Internet | Local Squid and, in some nodes, Microsoft Proxy Server on Windows NT; central NAT (T1) / Squid y, en algunos nodos, Microsoft Proxy Server sobre Windows NT; NAT central (T1) | Squid OS, exact software versions, configuration and NAT mode; exact rules and dates / SO de Squid, versiones específicas, configuración y modalidad NAT; reglas exactas y fechas |
 
 See [IP addressing model](ip-addressing.md). No actual public IPv4 values are published. / Ver [modelo de direccionamiento IP](ip-addressing.md). No se publican valores reales de IPv4 pública.
 
