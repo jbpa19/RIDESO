@@ -14,6 +14,13 @@ José Bernardo Peña Arcila identifies Apache HTTP Server and Microsoft Internet
 | Proxy | Squid; Microsoft Proxy Server on Windows NT in some local nodes / Squid; Microsoft Proxy Server sobre Windows NT en algunos nodos locales | Proxy for Internet access / Intermediación de acceso a Internet |
 | NAT | Central nodes / Nodos centrales | IP address translation / Traducción de direcciones IP |
 | Voice / Voz | Cisco MC3810 with FXS/FXO, VoIP and PBX integration / Cisco MC3810 con FXS/FXO, VoIP e integración PBX | Telephony integration / Integración telefónica |
+| Monitoring / Monitoreo | MRTG (T1; interpreted from the participant's spelling “MRGT”) / MRTG (T1; interpretación de la grafía «MRGT») | Traffic-load graphs for network links / Gráficos de carga de tráfico en enlaces |
+
+## Network monitoring / Monitoreo de red
+
+Peña Arcila recalls MRTG (Multi Router Traffic Grapher) as the monitoring tool (T1; name interpreted from “MRGT”). The [MRTG project documentation](https://oss.oetiker.ch/mrtg/) describes network-interface traffic monitoring and graphical reporting using SNMP-capable devices (M7). This describes product capability, not evidence of the actual RIDESO polling protocol or configuration. Historical versions, monitored interfaces, deployment sites, polling intervals and configuration files remain unknown.
+
+Peña Arcila recuerda MRTG (Multi Router Traffic Grapher) como herramienta de monitoreo (T1; nombre interpretado de «MRGT»). La documentación del proyecto MRTG describe el monitoreo del tráfico de interfaces y la generación de gráficos mediante dispositivos compatibles con SNMP (M7). Estas son capacidades del producto, no pruebas del protocolo de consulta ni de la configuración real de RIDESO. Se desconocen las versiones históricas, interfaces monitoreadas, sedes, intervalos de consulta y archivos de configuración.
 
 ## Functional services view / Vista funcional de servicios
 
@@ -25,6 +32,7 @@ flowchart LR
     W -.-> C["FTP — some nodes / algunos nodos"]
     W -.-> D["Internet access / Proxy + NAT"]
     W -.-> E["VoIP / PBX integration"]
+    W -.-> F["MRTG — traffic monitoring / monitoreo de tráfico"]
 ```
 
 This diagram is a catalog of reported functions. It is not a site-specific topology, deployment map or exact connectivity path. / El diagrama es un catálogo de funciones relatadas. No es una topología por sede, mapa de despliegue ni ruta de conectividad exacta.
