@@ -27,6 +27,16 @@ Source: T1 ([references](../publications/references.md)). No claim is made that 
 
 Fuente: T1. No se afirma que todas las instituciones utilizaran todas las tecnologías, que el enlace a Internet de CANTV empleara un medio específico, ni que el cambio de acceso a Internet coincidiera con la transformación institucional hacia RIU.
 
+## Network equipment and telephony / Equipamiento e integración telefónica
+
+According to the first-person technical account (T1), principal network links used Cisco 4500 routers. Institutional nodes used Cisco MC3810 multiservice access concentrators equipped with FXS/FXO interfaces, integrating VoIP and institutional telephone exchanges (PBXs). The physical locations, quantities, IOS releases, port counts and circuit configurations remain pending.
+
+Según el testimonio técnico (T1), los enlaces principales empleaban routers Cisco 4500. Los nodos institucionales utilizaban concentradores multiservicio Cisco MC3810, con interfaces FXS/FXO para VoIP e integración con las centrales telefónicas (PBX) de las instituciones. Quedan pendientes ubicaciones, cantidades, versiones de IOS, número de puertos y configuración de circuitos.
+
+Cisco's historical product documentation (M1–M3) corroborates the equipment's technical capabilities, not the specific RIDESO installation. / La documentación histórica del fabricante (M1–M3) respalda las capacidades técnicas de los equipos, no su instalación específica en RIDESO.
+
+See the [voice integration and equipment model](voice-integration.md) for a functional diagram and recovery checklist. / Consultar el [modelo de equipos e integración de voz](voice-integration.md) para ver el diagrama funcional y datos pendientes.
+
 ## Conceptual reconstruction / Reconstrucción conceptual
 
 The following diagram groups documented components and the intended scope. Dotted lines are conceptual relationships, not confirmed physical circuits, routing paths or a star topology.
