@@ -1,5 +1,25 @@
 # Founders and contributors / Fundadores y colaboradores
 
-José Bernardo Peña Arcila and Dr. Dumar Ramírez participated in the construction and development of RIDESO, according to participant testimony. Further institutional records will be incorporated as verified.
+## José Bernardo Peña Arcila
 
-José Bernardo Peña Arcila y el Dr. Dumar Ramírez participaron en la construcción y desarrollo de RIDESO, según testimonios de participantes. Se incorporarán registros institucionales adicionales conforme se verifiquen.
+- National coordinator of RIDESO (1995–2001). / Coordinador nacional de RIDESO (1995–2001).
+- Founding member and advisor (2001–2017), including the RIU stage as a founding advisor. / Miembro fundador y asesor (2001–2017), incluida la etapa RIU.
+- His professional record describes planning and supervision of WAN development for 25 official higher education institutions. / Su registro profesional describe la planificación y supervisión del desarrollo WAN para 25 instituciones.
+
+Sources / Fuentes: S3, T1 in the [bibliography](../publications/references.md).
+
+## Dr. Dumar Ramírez
+
+Participant in the creation and development of RIDESO alongside Peña Arcila, according to the latter's account. His published retrospective describes early connectivity initiatives, training and institutional collaboration. / Participó en la construcción y desarrollo de RIDESO junto a Peña Arcila, según el testimonio de este último. Su relato publicado describe antecedentes, capacitación y colaboración institucional.
+
+Sources / Fuentes: S2, T1.
+
+## Roberto Saettone
+
+Dumar Ramírez's retrospective identifies Roberto Saettone as RIU's national coordinator. The precise appointment and succession dates remain to be documented. / El relato de Dumar Ramírez identifica a Roberto Saettone como coordinador nacional de RIU. Quedan pendientes las fechas exactas de nombramiento y relevo.
+
+Source / Fuente: S2.
+
+## Acknowledgements / Reconocimientos
+
+This is not an exhaustive list; institutional records and verified accounts will help recognize additional contributors and coordinators. / Esta lista no es exhaustiva; se incorporarán otros colaboradores y coordinadores a medida que se recuperen registros y testimonios.
