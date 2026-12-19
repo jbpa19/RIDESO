@@ -57,6 +57,7 @@ See [IP addressing model](ip-addressing.md). No actual public IPv4 values are pu
 
 | Service / Servicio | Reported scope / Alcance relatado | Pending / Pendiente |
 | --- | --- | --- |
+| Server operating systems / Sistemas operativos de servidores | Debian GNU/Linux; Windows NT for Microsoft Proxy Server at some local nodes (T1) / Debian GNU/Linux; Windows NT para Microsoft Proxy Server en algunos nodos locales (T1) | Versions, server inventory, site and service assignments, deployment dates / Versiones, inventario de servidores, sedes, asignación de servicios y fechas |
 | Web servers / Servidores web | Apache HTTP Server and Microsoft IIS (T1) / Apache HTTP Server y Microsoft IIS (T1) | Sites, versions, OS, hosting and dates / Sedes, versiones, SO, alojamiento y fechas |
 | Electronic mail / Correo electrónico | Sendmail and Microsoft Exchange (T1) / Sendmail y Microsoft Exchange (T1) | Sites, versions, OS, domain arrangements and dates / Sedes, versiones, SO, dominios y fechas |
 | FTP | Some nodes only (T1) / Solo algunos nodos (T1) | Sites, software, account/access policy, dates / Sedes, software, política de acceso y fechas |
