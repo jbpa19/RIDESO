@@ -10,7 +10,8 @@
 | Historical role / Función | RIU central node / Nodo central de RIU |
 | Period / Período | 2000–2001 |
 | Source / Fuente | S1, PDF p. 5 ([bibliography](../publications/references.md)) |
-| Carrier, circuits, hardware specific to this site, IP plan and routing / Operador, circuitos, equipos específicos de esta sede, direccionamiento y enrutamiento | Not yet documented / Pendiente de documentar |
+| Public IPv4 / IPv4 pública | Public addresses at this node, according to T1 / Direcciones públicas en este nodo, según T1 |
+| Carrier, circuits, hardware specific to this site, exact IP plan and routing / Operador, circuitos, equipos específicos de esta sede, direccionamiento exacto y enrutamiento | Not yet documented / Pendiente de documentar |
 
 ## Project-level connectivity record / Registro de conectividad a nivel del proyecto
 
@@ -26,8 +27,8 @@ Project-level recollections must not be copied into the node-specific record unl
 
 | Equipment / Equipo | Reported role / Función relatada | Pending / Pendiente |
 | --- | --- | --- |
-| Cisco 4500 (historical router) | Principal links / Enlaces principales (T1) | Exact variants, locations, modules, IOS, interfaces, routing and circuit rates. / Variantes, ubicaciones, módulos, IOS, interfaces, enrutamiento y capacidades. |
-| Cisco MC3810 multiservice access concentrator | Institutional nodes, VoIP and connection with existing PBXs using FXS/FXO (T1). / Nodos institucionales, VoIP y conexión con centrales telefónicas mediante FXS/FXO (T1). | Sites, module/port counts, DSP, IOS, codecs, signaling, dial plan, QoS and specific PBX interconnection. / Sedes, módulos y puertos, DSP, IOS, códecs, señalización, plan de numeración, QoS y conexión específica a PBX. |
+| Cisco 4500 (historical router) | Principal links / Enlaces principales (T1) | Exact variants, locations, modules, exact IOS release, interfaces, routing and circuit rates. / Variantes, ubicaciones, módulos, versión IOS exacta, interfaces, enrutamiento y capacidades. |
+| Cisco MC3810 multiservice access concentrator | Institutional nodes, VoIP and connection with existing PBXs using FXS/FXO (T1). / Nodos institucionales, VoIP y conexión con centrales telefónicas mediante FXS/FXO (T1). | Sites, module/port counts, DSP, exact IOS release, codecs, signaling, dial plan, QoS and specific PBX interconnection. / Sedes, módulos y puertos, DSP, versión IOS exacta, códecs, señalización, plan de numeración, QoS y conexión específica a PBX. |
 
 Manufacturer references: M1–M3 in the [bibliography](../publications/references.md). / Referencias técnicas del fabricante: M1–M3 en la bibliografía.
 
@@ -40,6 +41,17 @@ Manufacturer references: M1–M3 in the [bibliography](../publications/reference
 | BGP | Tests only; no verified production deployment / Pruebas; sin despliegue operativo verificado (T1) | Test topology, BGP version, ASN, peer roles, policies, objective, observations and dates / Topología de prueba, versión, ASN, vecinos, políticas, objetivo, observaciones y fechas |
 
 See [routing model](routing.md). Per-node configurations remain unverified. / Ver [modelo de enrutamiento](routing.md). Las configuraciones por nodo siguen sin verificar.
+
+## Project-level addressing and IOS record / Registro de direccionamiento e IOS a nivel del proyecto
+
+| Field / Campo | Reported value / Valor relatado | Pending / Pendiente |
+| --- | --- | --- |
+| Cisco software / Software Cisco | IOS 12 (T1) | Exact release/train and per-device assignment / Versión y rama exactas y asignación por equipo |
+| Institutional private IPv4 / IPv4 privada institucional | Separate address groups from 10.0.0.0, within RFC 1918 10.0.0.0/8 (T1, R5) / Grupos separados procedentes de 10.0.0.0, dentro del bloque privado RFC 1918 | Subnet lengths, actual allocations, interface and WAN transit addressing / Longitudes de subred, asignaciones reales, direcciones de interfaces y tránsito WAN |
+| Public IPv4 / IPv4 pública | FUNDANDINA Caracas, FUNDANDINA San Cristóbal, IUT de La Victoria (T1) | Dates, assigned prefixes, provider and exact border configuration / Fechas, prefijos asignados, proveedor y configuración de borde |
+| Internet egress / Salida a Internet | Mechanism unknown / Mecanismo pendiente | NAT/PAT, proxy or other mechanism; do not infer / NAT/PAT, proxy u otro mecanismo; no inferir |
+
+See [IP addressing model](ip-addressing.md). No actual public IPv4 values are published. / Ver [modelo de direccionamiento IP](ip-addressing.md). No se publican valores reales de IPv4 pública.
 
 ## Per-node record / Ficha por nodo
 
