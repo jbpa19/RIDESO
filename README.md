@@ -2,19 +2,24 @@
 
 [Español](README.es.md)
 
-RIDESO (Red Nacional de Institutos y Colegios Universitarios) was a Venezuelan educational networking initiative. This repository preserves its history and documents its technical architecture and evolution into the Red de Información Universitaria (RIU).
+**Venezuela | 1995–2017: documented leadership and advisory period**
+
+RIDESO was a Venezuelan higher education networking initiative. Historical sources identify it as *Red de Institutos de Educación Superior Oficiales*. This independent historical archive preserves its development, reconstructs the WAN architecture and documents its evolution toward the Red de Información Universitaria (RIU).
 
 ## Historical leadership
 
-According to participant testimony, José Bernardo Peña Arcila served as National Coordinator (1995–2001) and Founding Member and Advisor (2001–2017). Dr. Dumar Ramírez collaborated in the construction and development of RIDESO. Following the transition to RIU, Peña Arcila participated as an advisor in his capacity as a founding member.
+José Bernardo Peña Arcila was National Coordinator (1995–2001) and, according to his account, Founding Member and Advisor (2001–2017). During the RIU stage he participated as a founding advisor. Dr. Dumar Ramírez contributed to the construction and development of RIDESO. His historical account identifies Roberto Saettone as national coordinator of RIU.
 
-## Documentation objectives
+## Historical and technical archive
 
-- Historical timeline and institutional context
-- WAN architecture, connectivity and network services
-- Leadership, publications and historical records
-- Preservation of original technical documentation where authorized
+| Section | Contents |
+| --- | --- |
+| [History](history/historical-timeline.md) | Dated milestones and unresolved questions |
+| [Leadership](leadership/founders.md) | Founders and contributors |
+| [WAN architecture](network-architecture/README.md) | Documented baseline and conceptual diagram |
+| [Configuration inventory](network-architecture/configuration-inventory.md) | Template for recovering actual historical configurations |
+| [Publications and references](publications/references.md) | Academic sources, professional records and participant testimony |
 
 ## Project status
 
-Historical reconstruction in progress, not an operational network. Documentary evidence, participant testimony and pending verification will be distinguished. Sensitive configurations and credentials will not be published. Licensing of historical materials remains subject to rights verification.
+Historical reconstruction in progress, not an operational network. The dates refer to the documented and recalled leadership period, not a claim of uninterrupted operations. Technical claims distinguish historical observations, proposals and testimony; exact topology and equipment remain subject to evidence. Sensitive configurations and credentials will not be published. Rights to historical materials must be respected.
