@@ -2,16 +2,24 @@
 
 [English](README.md)
 
-RIDESO (Red Nacional de Institutos y Colegios Universitarios) fue una iniciativa venezolana de conectividad educativa. Este repositorio preserva su historia, arquitectura tecnológica y evolución hacia la Red de Información Universitaria (RIU).
+**Venezuela | 1995–2017: período de coordinación y asesoría**
+
+RIDESO fue una iniciativa venezolana de conectividad para la educación superior, identificada en fuentes históricas como *Red de Institutos de Educación Superior Oficiales*. Este archivo histórico independiente preserva su desarrollo, reconstruye su arquitectura WAN y documenta su evolución hacia la Red de Información Universitaria (RIU).
 
 ## Liderazgo histórico
 
-Según el testimonio de sus participantes, José Bernardo Peña Arcila fue coordinador nacional (1995–2001) y miembro fundador y asesor (2001–2017). El Dr. Dumar Ramírez colaboró en la construcción y desarrollo de RIDESO. Tras la transición a RIU, Peña Arcila participó como asesor en calidad de miembro fundador.
+José Bernardo Peña Arcila fue coordinador nacional (1995–2001) y, según su propio testimonio, miembro fundador y asesor (2001–2017). Durante la etapa RIU participó como asesor en calidad de miembro fundador. El Dr. Dumar Ramírez colaboró en la construcción y desarrollo de RIDESO. Su relato histórico identifica a Roberto Saettone como coordinador nacional de RIU.
 
-## Documentación
+## Archivo histórico y técnico
 
-- [Cronología histórica](history/historical-timeline.md)
-- [Fundadores](leadership/founders.md)
-- [Referencias](publications/references.md)
+| Sección | Contenido |
+| --- | --- |
+| [Cronología](history/historical-timeline.md) | Hitos fechados y preguntas pendientes |
+| [Liderazgo](leadership/founders.md) | Fundadores y colaboradores |
+| [Arquitectura WAN](network-architecture/README.md) | Base documental y diagrama conceptual |
+| [Inventario de configuración](network-architecture/configuration-inventory.md) | Plantilla para recuperar las configuraciones históricas reales |
+| [Publicaciones y referencias](publications/references.md) | Fuentes académicas, registros profesionales y testimonios |
 
-Reconstrucción documental en curso, no una red operativa. Se distinguirán evidencias, testimonios y datos pendientes de verificación. No se publicarán credenciales ni configuraciones sensibles.
+## Estado del proyecto
+
+Reconstrucción documental en curso, no una red operativa. El período señalado corresponde a las responsabilidades de coordinación y asesoría, no a una afirmación de operación ininterrumpida. Se diferencian observaciones históricas, propuestas y testimonios; la topología y los equipos exactos están pendientes de recuperación. No se publicarán credenciales ni configuraciones sensibles. Se respetarán los derechos de los documentos históricos.
