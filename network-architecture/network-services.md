@@ -4,12 +4,12 @@
 
 ## Historical service catalog / Catálogo histórico de servicios
 
-José Bernardo Peña Arcila identifies web servers, electronic mail and FTP in some nodes, in addition to the previously documented network infrastructure and voice integration (T1). This catalog distinguishes service types from specific installations: it does not assert that all institutions maintained their own web or email server. / José Bernardo Peña Arcila identifica servidores web, correo electrónico y FTP en algunos nodos, además de la infraestructura de conectividad e integración de voz documentada previamente (T1). El catálogo distingue tipos de servicio de instalaciones concretas: no afirma que todas las instituciones mantuvieran su propio servidor web o de correo.
+José Bernardo Peña Arcila identifies Apache HTTP Server and Microsoft Internet Information Services (IIS) for web services, Sendmail and Microsoft Exchange for electronic mail, and FTP at some nodes, in addition to the previously documented network infrastructure and voice integration (T1). This catalog distinguishes service types from specific installations: it does not assert that all institutions maintained their own web or email server. / José Bernardo Peña Arcila identifica Apache HTTP Server y Microsoft Internet Information Services (IIS) para servicios web, Sendmail y Microsoft Exchange para correo electrónico, y FTP en algunos nodos, además de la infraestructura de conectividad e integración de voz documentada previamente (T1). El catálogo distingue tipos de servicio de instalaciones concretas: no afirma que todas las instituciones mantuvieran su propio servidor web o de correo.
 
 | Service / Servicio | Reported implementation / Implementación relatada | General function / Función general |
 | --- | --- | --- |
-| Web servers / Servidores web | Reported in the network; site distribution unknown / Relatados en la red; distribución por sede pendiente | Hosting and delivery of web content / Alojamiento y publicación de contenidos web |
-| Electronic mail / Correo electrónico | Reported in the network; mail software and hosting unknown / Relatado en la red; software y alojamiento pendientes | Electronic communication / Comunicación electrónica |
+| Web servers / Servidores web | Apache HTTP Server and Microsoft IIS; site distribution and versions unknown (T1) / Apache HTTP Server y Microsoft IIS; distribución por sede y versiones pendientes (T1) | Hosting and delivery of web content / Alojamiento y publicación de contenidos web |
+| Electronic mail / Correo electrónico | Sendmail and Microsoft Exchange; site distribution, versions and hosting unknown (T1) / Sendmail y Microsoft Exchange; distribución por sede, versiones y alojamiento pendientes (T1) | Electronic communication / Comunicación electrónica |
 | FTP | Reported at some nodes only / Relatado solo en algunos nodos | File transfer / Transferencia de archivos |
 | Proxy | Squid; Microsoft Proxy Server on Windows NT in some local nodes / Squid; Microsoft Proxy Server sobre Windows NT en algunos nodos locales | Proxy for Internet access / Intermediación de acceso a Internet |
 | NAT | Central nodes / Nodos centrales | IP address translation / Traducción de direcciones IP |
@@ -20,8 +20,8 @@ José Bernardo Peña Arcila identifies web servers, electronic mail and FTP in s
 ```mermaid
 flowchart LR
     W["RIDESO — private WAN / WAN privada"]
-    W -.-> A["Web / Servidores web"]
-    W -.-> B["Email / Correo"]
+    W -.-> A["Web / Servidores web<br/>Apache · Microsoft IIS"]
+    W -.-> B["Email / Correo<br/>Sendmail · Microsoft Exchange"]
     W -.-> C["FTP — some nodes / algunos nodos"]
     W -.-> D["Internet access / Proxy + NAT"]
     W -.-> E["VoIP / PBX integration"]
