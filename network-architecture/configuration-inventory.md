@@ -61,6 +61,7 @@ See [IP addressing model](ip-addressing.md). No actual public IPv4 values are pu
 | Web servers / Servidores web | Apache HTTP Server and Microsoft IIS (T1) / Apache HTTP Server y Microsoft IIS (T1) | Sites, versions, OS, hosting and dates / Sedes, versiones, SO, alojamiento y fechas |
 | Electronic mail / Correo electrónico | Sendmail and Microsoft Exchange (T1) / Sendmail y Microsoft Exchange (T1) | Sites, versions, OS, domain arrangements and dates / Sedes, versiones, SO, dominios y fechas |
 | FTP | Some nodes only (T1) / Solo algunos nodos (T1) | Sites, software, account/access policy, dates / Sedes, software, política de acceso y fechas |
+| DNS | BIND (T1) | Version, server sites, zones, recursion and authority roles, delegation, dates / Versión, sedes de servidores, zonas, funciones recursivas y autoritativas, delegaciones y fechas |
 | Network monitoring / Monitoreo de red | MRTG (T1; “MRGT” interpreted as MRTG) / MRTG (T1; «MRGT» interpretado como MRTG) | Versions, polling protocol, interfaces, intervals, host OS, location and dates / Versiones, protocolo de consulta, interfaces, intervalos, SO, ubicación y fechas |
 
 For more detail, see the [services catalog](network-services.md). / Para más información, consultar el [catálogo de servicios](network-services.md).
