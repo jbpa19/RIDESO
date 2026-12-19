@@ -35,11 +35,13 @@ Exact PBX wiring is unknown. An FXO port on the voice gateway can connect to an 
 
 Cisco introduced the historic Cisco 4500 modular WAN router in 1994 (M1). The MC3810 platform's multiservice and analog voice capabilities are documented by Cisco (M2, M3). These sources support feasibility; the actual deployment is attributed to T1. / Cisco presentó el router WAN modular histórico Cisco 4500 en 1994 (M1). Las capacidades multiservicio y de voz analógica del MC3810 están documentadas por Cisco (M2, M3). Estas fuentes respaldan la viabilidad técnica; el despliegue real se atribuye a T1.
 
+The recalled software family is Cisco IOS 12 (T1); the precise MC3810 release and voice feature set remain unverified. / La familia de software recordada es Cisco IOS 12 (T1); quedan sin verificar la versión específica del MC3810 y el conjunto de funciones de voz.
+
 ## Configuration details to recover / Datos de configuración pendientes
 
 - Sites, model variants, interface modules and circuit capacities. / Sedes, variantes, módulos y capacidades.
 - PBX manufacturer, analog port assignments, signaling and dialing plan. / Fabricante de PBX, asignación de puertos analógicos, señalización y plan de numeración.
-- IOS release, voice codecs, DSPs, routing and QoS parameters. / Versión de IOS, códecs, DSP, enrutamiento y parámetros QoS.
+- Exact IOS 12 release, voice codecs, DSPs, routing and QoS parameters. / Versión exacta de IOS 12, códecs, DSP, enrutamiento y parámetros QoS.
 - Original configuration records and permission to publish sanitized excerpts. / Registros originales y autorización para publicar extractos depurados.
 
 No deployable configuration is asserted here. / No se presenta una configuración ejecutable.
