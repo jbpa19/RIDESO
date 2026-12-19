@@ -11,6 +11,22 @@
 
 See [sources](../publications/references.md). / Ver [fuentes](../publications/references.md).
 
+## Connectivity evolution / Evolución de la conectividad
+
+Based on Peña Arcila's first-person technical account (T1), RIDESO used a heterogeneous WAN to interconnect institutes and university colleges (IUT and CU). The technologies discussed in his account include VSAT, Frame Relay, dedicated circuits and dial-up access; the precise medium installed at each institution, link capacity and dates are still to be recovered.
+
+Según el testimonio técnico de primera mano de Peña Arcila (T1), RIDESO utilizó una WAN heterogénea para interconectar los IUT y CU. Su relato se refiere a una combinación de tecnologías que comprende VSAT, Frame Relay, líneas dedicadas y conexiones mediante módem; está pendiente precisar el medio instalado en cada institución, las capacidades y las fechas.
+
+| Aspect / Aspecto | Initial stage / Etapa inicial | Later stage / Etapa posterior |
+| --- | --- | --- |
+| Internet access / Acceso a Internet | VSAT in collaboration with Dr. Dumar Ramírez / VSAT junto al Dr. Dumar Ramírez | CANTV Internet link / Enlace a Internet de CANTV |
+| Institutional WAN / WAN institucional | Mixed telecommunications technologies / Tecnologías de telecomunicaciones combinadas | Individual link evolution not yet documented / Evolución de enlaces individuales pendiente |
+| Dates / Fechas | Pending / Pendientes | Pending / Pendientes |
+
+Source: T1 ([references](../publications/references.md)). No claim is made that all institutions used every technology, that the CANTV Internet connection used any specific medium, or that the Internet transition coincided with the institutional transition to RIU.
+
+Fuente: T1. No se afirma que todas las instituciones utilizaran todas las tecnologías, que el enlace a Internet de CANTV empleara un medio específico, ni que el cambio de acceso a Internet coincidiera con la transformación institucional hacia RIU.
+
 ## Conceptual reconstruction / Reconstrucción conceptual
 
 The following diagram groups documented components and the intended scope. Dotted lines are conceptual relationships, not confirmed physical circuits, routing paths or a star topology.
@@ -28,6 +44,17 @@ flowchart LR
     end
     S["Institutional information and connectivity<br/>Información y conectividad institucional"]
     W -.-> S
+```
+
+### Internet access evolution / Evolución del acceso a Internet
+
+Sequence reported by a participant; this is not a physical topology. / Secuencia relatada por un participante; no representa una topología física.
+
+```mermaid
+flowchart LR
+    A["Initial Internet access / Acceso inicial<br/>VSAT — Dr. Dumar Ramírez"] -->|Later / Posteriormente| B["Internet access / Acceso a Internet<br/>CANTV"]
+    C["Institutional WAN / WAN institucional<br/>Mixed access technologies"] -.->|Distinct function / Función distinta| A
+    C -.-> B
 ```
 
 ## Technical recovery / Recuperación técnica
