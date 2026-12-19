@@ -49,7 +49,7 @@ See [routing model](routing.md). Per-node configurations remain unverified. / Ve
 | Cisco software / Software Cisco | IOS 12 (T1) | Exact release/train and per-device assignment / Versión y rama exactas y asignación por equipo |
 | Institutional private IPv4 / IPv4 privada institucional | Separate address groups from 10.0.0.0, within RFC 1918 10.0.0.0/8 (T1, R5) / Grupos separados procedentes de 10.0.0.0, dentro del bloque privado RFC 1918 | Subnet lengths, actual allocations, interface and WAN transit addressing / Longitudes de subred, asignaciones reales, direcciones de interfaces y tránsito WAN |
 | Public IPv4 / IPv4 pública | FUNDANDINA Caracas, FUNDANDINA San Cristóbal, IUT de La Victoria (T1) | Dates, assigned prefixes, provider and exact border configuration / Fechas, prefijos asignados, proveedor y configuración de borde |
-| Internet egress / Salida a Internet | Mechanism unknown / Mecanismo pendiente | NAT/PAT, proxy or other mechanism; do not infer / NAT/PAT, proxy u otro mecanismo; no inferir |
+| Internet egress / Salida a Internet | Proxy servers in local nodes; NAT at central nodes (T1) / Servidores proxy en nodos locales; NAT en nodos centrales (T1) | Proxy software, OS, configuration and NAT mode; exact rules and dates / Software proxy, SO, configuración y modalidad NAT; reglas exactas y fechas |
 
 See [IP addressing model](ip-addressing.md). No actual public IPv4 values are published. / Ver [modelo de direccionamiento IP](ip-addressing.md). No se publican valores reales de IPv4 pública.
 
@@ -66,6 +66,7 @@ Copy this template for each dated node or campus. / Copiar esta ficha para cada 
 | Router, switch, server and OS / Router, switch, servidor y SO | Unknown / Pendiente |
 | Routing, addressing and interfaces / Enrutamiento, direccionamiento e interfaces | Unknown / Pendiente |
 | Services and management / Servicios y administración | Unknown / Pendiente |
+| Local proxy or central NAT, if applicable / Proxy local o NAT central, según corresponda | Exact software, host, mode and policies pending / Software, equipo, modalidad y políticas específicas pendientes |
 | Voice interfaces, PBX integration and telephone signaling / Interfaces de voz, integración PBX y señalización telefónica | Unknown / Pendiente |
 | Dial plan, codec and QoS / Plan de numeración, códec y QoS | Unknown / Pendiente |
 | Original document or participant account / Documento original o testimonio | Unknown / Pendiente |
