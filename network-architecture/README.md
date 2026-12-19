@@ -61,6 +61,8 @@ El testimonio del participante (T1) identifica Apache HTTP Server y Microsoft II
 
 Debian GNU/Linux is the server Linux distribution recalled by Peña Arcila (T1); Windows NT is documented for Microsoft Proxy Server at some local nodes. Exact releases and service-to-server assignments remain unknown. / Debian GNU/Linux es la distribución Linux para servidores recordada por Peña Arcila (T1); Windows NT está documentado para Microsoft Proxy Server en algunos nodos locales. Las versiones y la asignación de servicios por servidor siguen pendientes.
 
+BIND is identified as the project's DNS software (T1); its historical domain and zone architecture, server locations, roles and versions remain pending. / BIND se identifica como software DNS del proyecto (T1); quedan pendientes la arquitectura histórica de dominios y zonas, las ubicaciones de servidores, funciones y versiones.
+
 MRTG (Multi Router Traffic Grapher) is recalled as the network monitoring tool (T1; name interpreted from “MRGT”). Its interface traffic graphs are documented by the product project (M7); actual RIDESO monitoring configuration remains pending. / Se recuerda MRTG (Multi Router Traffic Grapher) como herramienta de monitoreo (T1; grafía «MRGT» interpretada). Sus gráficos de tráfico de interfaces están documentados por el proyecto del producto (M7); la configuración de monitoreo de RIDESO permanece pendiente.
 
 See [institutional network services](network-services.md) for the historical service catalog. / Consultar [servicios de red institucionales](network-services.md) para el catálogo histórico de servicios.
