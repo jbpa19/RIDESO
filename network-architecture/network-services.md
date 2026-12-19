@@ -14,7 +14,12 @@ José Bernardo Peña Arcila identifies Apache HTTP Server and Microsoft Internet
 | Proxy | Squid; Microsoft Proxy Server on Windows NT in some local nodes / Squid; Microsoft Proxy Server sobre Windows NT en algunos nodos locales | Proxy for Internet access / Intermediación de acceso a Internet |
 | NAT | Central nodes / Nodos centrales | IP address translation / Traducción de direcciones IP |
 | Voice / Voz | Cisco MC3810 with FXS/FXO, VoIP and PBX integration / Cisco MC3810 con FXS/FXO, VoIP e integración PBX | Telephony integration / Integración telefónica |
+| DNS | BIND (T1) | Name resolution / Resolución de nombres |
 | Monitoring / Monitoreo | MRTG (T1; interpreted from the participant's spelling “MRGT”) / MRTG (T1; interpretación de la grafía «MRGT») | Traffic-load graphs for network links / Gráficos de carga de tráfico en enlaces |
+
+## Domain Name System (DNS) / Sistema de nombres de dominio (DNS)
+
+Peña Arcila confirms BIND as the DNS software used in RIDESO (T1). Historical versions, hosting sites, authoritative versus recursive roles, institutional zones, delegation arrangements and the national domain name remain to be recovered. / Peña Arcila confirma BIND como software DNS utilizado en RIDESO (T1). Quedan por recuperar las versiones, sedes de alojamiento, funciones de autoridad o recursión, zonas institucionales, delegaciones y el nombre de dominio nacional.
 
 ## Server operating systems / Sistemas operativos de servidores
 
@@ -39,13 +44,14 @@ flowchart LR
     W -.-> D["Internet access / Proxy + NAT"]
     W -.-> E["VoIP / PBX integration"]
     W -.-> F["MRTG — traffic monitoring / monitoreo de tráfico"]
+    W -.-> G["DNS — BIND"]
 ```
 
 This diagram is a catalog of reported functions. It is not a site-specific topology, deployment map or exact connectivity path. / El diagrama es un catálogo de funciones relatadas. No es una topología por sede, mapa de despliegue ni ruta de conectividad exacta.
 
 ## Evidence distinction / Distinción de evidencias
 
-The 2010 publication (S1) reports institutional variation and describes further proposed projects and integration services. Proposed services, including broader voice, video, and information integration goals, must not be mistaken for verified deployment. DNS, library systems and video-conferencing implementation should be separately confirmed for any particular period or institution. / La publicación de 2010 (S1) describe diferencias institucionales y proyectos posteriores de integración. Las propuestas, incluidos objetivos más amplios de voz, video e integración de información, no deben confundirse con despliegues verificados. DNS, sistemas bibliotecarios y videoconferencias deben confirmarse por separado para cada período o institución.
+The 2010 publication (S1) reports institutional variation and describes further proposed projects and integration services. Proposed services, including broader voice, video, and information integration goals, must not be mistaken for verified deployment. Although BIND is now identified at project level (T1), its site-specific deployment, as well as library systems and video-conferencing implementation, should be separately confirmed for particular periods or institutions. / La publicación de 2010 (S1) describe diferencias institucionales y proyectos posteriores de integración. Las propuestas, incluidos objetivos más amplios de voz, video e integración de información, no deben confundirse con despliegues verificados. Aunque BIND ya está identificado a nivel del proyecto (T1), su despliegue por sede, así como la implantación de sistemas bibliotecarios y videoconferencias, deben confirmarse por separado para cada período o institución.
 
 ## Service inventory template / Plantilla de inventario por servicio
 
