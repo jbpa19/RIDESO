@@ -12,7 +12,7 @@ José Bernardo Peña Arcila was National Coordinator (1995–2001) and, accordin
 
 ## Connectivity evolution
 
-The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending.
+The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending. His account identifies Cisco 4500 routers for the principal links and Cisco MC3810 multiservice concentrators at institutional nodes, integrating VoIP with existing PBXs using FXS/FXO interfaces.
 
 ## Historical and technical archive
 
@@ -21,9 +21,10 @@ The project combined telecommunications technologies to interconnect institutes 
 | [History](history/historical-timeline.md) | Dated milestones and unresolved questions |
 | [Leadership](leadership/founders.md) | Founders and contributors |
 | [WAN architecture](network-architecture/README.md) | Documented baseline and conceptual diagram |
+| [Voice and PBX integration](network-architecture/voice-integration.md) | Cisco equipment and functional telephony model |
 | [Configuration inventory](network-architecture/configuration-inventory.md) | Template for recovering actual historical configurations |
 | [Publications and references](publications/references.md) | Academic sources, professional records and participant testimony |
 
 ## Project status
 
-Historical reconstruction in progress, not an operational network. The dates refer to the documented and recalled leadership period, not a claim of uninterrupted operations. Technical claims distinguish historical observations, proposals and testimony; exact topology and equipment remain subject to evidence. Sensitive configurations and credentials will not be published. Rights to historical materials must be respected.
+Historical reconstruction in progress, not an operational network. The dates refer to the documented and recalled leadership period, not a claim of uninterrupted operations. Technical claims distinguish historical observations, proposals and testimony; exact topology and per-site equipment configurations remain subject to evidence. Sensitive configurations and credentials will not be published. Rights to historical materials must be respected.
