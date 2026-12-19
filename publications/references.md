@@ -20,7 +20,6 @@ This bibliography distinguishes publications, participant accounts and professio
 | R2 | Malkin, G. (1998). [RFC 2453: RIP Version 2](https://www.rfc-editor.org/info/rfc2453/) | Reference for RIP v2; actual RIDESO version unknown. / Referencia para RIP v2; versión real de RIDESO pendiente. |
 | R3 | Rekhter, Y.; Li, T. (1995). [RFC 1771: A Border Gateway Protocol 4 (BGP-4)](https://www.rfc-editor.org/info/rfc1771/) | Historical specification, subsequently superseded by RFC 4271; it does not establish the details or production deployment of the RIDESO tests. / Especificación histórica sustituida por RFC 4271; no demuestra detalles ni despliegue operativo de las pruebas de RIDESO. |
 | R4 | Cisco. [Cisco IOS IP Routing: Protocol-Independent Command Reference](https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html) | General reference for static routes; no evidence of the installed IOS version or historical commands. / Referencia general para rutas estáticas, no prueba de la versión IOS ni de comandos históricos. |
-
 | R5 | Rekhter et al. (1996). [RFC 1918: Address Allocation for Private Internets](https://www.rfc-editor.org/info/rfc1918/) | Defines the private 10.0.0.0/8 block; not evidence of the particular institutional allocations. / Define el bloque privado 10.0.0.0/8; no demuestra la asignación específica por institución. |
 
 ## Evidence policy / Política de evidencias
