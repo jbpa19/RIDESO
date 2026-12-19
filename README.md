@@ -12,7 +12,7 @@ José Bernardo Peña Arcila was National Coordinator (1995–2001) and, accordin
 
 ## Connectivity evolution
 
-The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending. His account identifies Cisco 4500 routers for the principal links and Cisco MC3810 multiservice concentrators at institutional nodes, integrating VoIP with existing PBXs using FXS/FXO interfaces. RIP and static routing were used; BGP was tested according to participant testimony, not established as production routing.
+The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending. His account identifies Cisco 4500 routers for the principal links and Cisco MC3810 multiservice concentrators at institutional nodes, integrating VoIP with existing PBXs using FXS/FXO interfaces. RIP and static routing were used; BGP was tested according to participant testimony, not established as production routing. The Cisco IOS 12 family is recalled, along with institution-specific private address groups from 10.0.0.0 and public IPv4 addresses only at FUNDANDINA Caracas, FUNDANDINA San Cristóbal and IUT de La Victoria. Exact allocations are not yet recovered.
 
 ## Historical and technical archive
 
@@ -23,6 +23,7 @@ The project combined telecommunications technologies to interconnect institutes 
 | [WAN architecture](network-architecture/README.md) | Documented baseline and conceptual diagram |
 | [Voice and PBX integration](network-architecture/voice-integration.md) | Cisco equipment and functional telephony model |
 | [Routing architecture](network-architecture/routing.md) | RIP, static routing and documented BGP testing |
+| [IPv4 addressing](network-architecture/ip-addressing.md) | Private institutional addressing and public-IP central nodes |
 | [Configuration inventory](network-architecture/configuration-inventory.md) | Template for recovering actual historical configurations |
 | [Publications and references](publications/references.md) | Academic sources, professional records and participant testimony |
 
