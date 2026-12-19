@@ -37,6 +37,14 @@ Cisco's historical product documentation (M1–M3) corroborates the equipment's 
 
 See the [voice integration and equipment model](voice-integration.md) for a functional diagram and recovery checklist. / Consultar el [modelo de equipos e integración de voz](voice-integration.md) para ver el diagrama funcional y datos pendientes.
 
+## Routing architecture / Arquitectura de enrutamiento
+
+According to the project participant's technical account (T1), RIDESO used RIP and static routing and conducted BGP tests. BGP remains classified as experimental rather than a verified production routing protocol; RIP version, per-node configuration, static routes, BGP peers and test dates remain unknown.
+
+Según el testimonio técnico (T1), RIDESO empleó RIP y enrutamiento estático y realizó pruebas con BGP. BGP se clasifica como experimental, no como protocolo de producción verificado. Se desconocen las versiones de RIP, configuraciones por nodo, rutas estáticas, vecinos BGP y fechas de pruebas.
+
+See the [routing model](routing.md) for the evidence and configuration recovery record. / Consultar el [modelo de enrutamiento](routing.md) para las evidencias y la ficha de recuperación de configuraciones.
+
 ## Conceptual reconstruction / Reconstrucción conceptual
 
 The following diagram groups documented components and the intended scope. Dotted lines are conceptual relationships, not confirmed physical circuits, routing paths or a star topology.
