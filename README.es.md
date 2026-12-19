@@ -12,7 +12,7 @@ José Bernardo Peña Arcila fue coordinador nacional (1995–2001) y, según su 
 
 ## Evolución de la conectividad
 
-La red combinó tecnologías de telecomunicaciones para interconectar los institutos y colegios universitarios. Según el testimonio técnico de Peña Arcila, el acceso a Internet comenzó mediante VSAT junto al Dr. Dumar Ramírez y pasó posteriormente a un enlace de CANTV. Las fechas y los detalles específicos de los enlaces permanecen pendientes de documentar. Su testimonio identifica routers Cisco 4500 en los enlaces principales y concentradores multiservicio Cisco MC3810 en los nodos institucionales, con integración VoIP y de centrales telefónicas mediante interfaces FXS/FXO. Se utilizó RIP y enrutamiento estático, y se realizaron pruebas con BGP según su testimonio, sin establecer un despliegue operativo de BGP. Su testimonio identifica Cisco IOS 12, grupos privados provenientes de 10.0.0.0 por institución y direcciones públicas únicamente en FUNDANDINA Caracas, FUNDANDINA San Cristóbal y el IUT de La Victoria. Las asignaciones exactas aún deben recuperarse.
+La red combinó tecnologías de telecomunicaciones para interconectar los institutos y colegios universitarios. Según el testimonio técnico de Peña Arcila, el acceso a Internet comenzó mediante VSAT junto al Dr. Dumar Ramírez y pasó posteriormente a un enlace de CANTV. Las fechas y los detalles específicos de los enlaces permanecen pendientes de documentar. Su testimonio identifica routers Cisco 4500 en los enlaces principales y concentradores multiservicio Cisco MC3810 en los nodos institucionales, con integración VoIP y de centrales telefónicas mediante interfaces FXS/FXO. Se utilizó RIP y enrutamiento estático, y se realizaron pruebas con BGP según su testimonio, sin establecer un despliegue operativo de BGP. Su testimonio identifica Cisco IOS 12, grupos privados provenientes de 10.0.0.0 por institución y direcciones públicas únicamente en FUNDANDINA Caracas, FUNDANDINA San Cristóbal y el IUT de La Victoria. El modelo de acceso a Internet incorporaba servidores proxy en los nodos locales y NAT en los centrales. Las asignaciones y configuraciones exactas aún deben recuperarse.
 
 ## Archivo histórico y técnico
 
@@ -23,7 +23,7 @@ La red combinó tecnologías de telecomunicaciones para interconectar los instit
 | [Arquitectura WAN](network-architecture/README.md) | Base documental y diagrama conceptual |
 | [Integración de voz y centrales telefónicas](network-architecture/voice-integration.md) | Equipos Cisco y modelo funcional de telefonía |
 | [Arquitectura de enrutamiento](network-architecture/routing.md) | RIP, rutas estáticas y pruebas con BGP |
-| [Direccionamiento IPv4](network-architecture/ip-addressing.md) | Grupos privados institucionales y nodos centrales con IP pública |
+| [Direccionamiento IPv4](network-architecture/ip-addressing.md) | Grupos privados institucionales, nodos centrales con IP pública, proxy local y NAT central |
 | [Inventario de configuración](network-architecture/configuration-inventory.md) | Plantilla para recuperar las configuraciones históricas reales |
 | [Publicaciones y referencias](publications/references.md) | Fuentes académicas, registros profesionales y testimonios |
 
