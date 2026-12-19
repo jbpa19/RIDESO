@@ -59,6 +59,8 @@ The participant's account (T1) identifies Apache HTTP Server and Microsoft IIS f
 
 El testimonio del participante (T1) identifica Apache HTTP Server y Microsoft IIS para servicios web, Sendmail y Microsoft Exchange para correo electrónico, y FTP en algunos nodos, además de la infraestructura de proxy, NAT y VoIP anteriormente descrita. Quedan pendientes la distribución por sede, plataformas anfitrionas, versiones, software de FTP y fechas; FTP se documenta únicamente para algunos nodos y no toda la red.
 
+MRTG (Multi Router Traffic Grapher) is recalled as the network monitoring tool (T1; name interpreted from “MRGT”). Its interface traffic graphs are documented by the product project (M7); actual RIDESO monitoring configuration remains pending. / Se recuerda MRTG (Multi Router Traffic Grapher) como herramienta de monitoreo (T1; grafía «MRGT» interpretada). Sus gráficos de tráfico de interfaces están documentados por el proyecto del producto (M7); la configuración de monitoreo de RIDESO permanece pendiente.
+
 See [institutional network services](network-services.md) for the historical service catalog. / Consultar [servicios de red institucionales](network-services.md) para el catálogo histórico de servicios.
 
 ## Conceptual reconstruction / Reconstrucción conceptual
