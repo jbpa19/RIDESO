@@ -16,6 +16,12 @@ José Bernardo Peña Arcila identifies Apache HTTP Server and Microsoft Internet
 | Voice / Voz | Cisco MC3810 with FXS/FXO, VoIP and PBX integration / Cisco MC3810 con FXS/FXO, VoIP e integración PBX | Telephony integration / Integración telefónica |
 | Monitoring / Monitoreo | MRTG (T1; interpreted from the participant's spelling “MRGT”) / MRTG (T1; interpretación de la grafía «MRGT») | Traffic-load graphs for network links / Gráficos de carga de tráfico en enlaces |
 
+## Server operating systems / Sistemas operativos de servidores
+
+Debian GNU/Linux is identified by Peña Arcila as the Linux distribution used for RIDESO servers (T1). Windows NT is also recalled as the host platform for Microsoft Proxy Server in some local nodes. The archive does not yet establish which Debian or Windows NT release was installed at each site or which services were hosted on each system beyond that specific Proxy Server association.
+
+Peña Arcila identifica Debian GNU/Linux como la distribución Linux utilizada en los servidores de RIDESO (T1). También recuerda Windows NT como plataforma anfitriona de Microsoft Proxy Server en algunos nodos locales. Aún no se han determinado las versiones de Debian o Windows NT por sede ni la asignación de servicios a cada sistema, salvo la asociación indicada de Proxy Server.
+
 ## Network monitoring / Monitoreo de red
 
 Peña Arcila recalls MRTG (Multi Router Traffic Grapher) as the monitoring tool (T1; name interpreted from “MRGT”). The [MRTG project documentation](https://oss.oetiker.ch/mrtg/) describes network-interface traffic monitoring and graphical reporting using SNMP-capable devices (M7). This describes product capability, not evidence of the actual RIDESO polling protocol or configuration. Historical versions, monitored interfaces, deployment sites, polling intervals and configuration files remain unknown.
