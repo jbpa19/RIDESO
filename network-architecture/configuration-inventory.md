@@ -10,7 +10,7 @@
 | Historical role / Función | RIU central node / Nodo central de RIU |
 | Period / Período | 2000–2001 |
 | Source / Fuente | S1, PDF p. 5 ([bibliography](../publications/references.md)) |
-| Carrier, circuits, hardware, IP plan and routing / Operador, circuitos, equipos, direccionamiento y enrutamiento | Not yet documented / Pendiente de documentar |
+| Carrier, circuits, hardware specific to this site, IP plan and routing / Operador, circuitos, equipos específicos de esta sede, direccionamiento y enrutamiento | Not yet documented / Pendiente de documentar |
 
 ## Project-level connectivity record / Registro de conectividad a nivel del proyecto
 
@@ -21,6 +21,15 @@
 | Subsequent Internet uplink / Enlace posterior a Internet | CANTV (T1). | Physical medium, connection site, capacity and transition date. / Medio físico, ubicación, capacidad y fecha de transición. |
 
 Project-level recollections must not be copied into the node-specific record unless supported for that particular institution. / No trasladar los recuerdos del proyecto a fichas de nodos individuales sin respaldo específico para cada institución.
+
+## Project-level equipment record / Registro de equipos a nivel del proyecto
+
+| Equipment / Equipo | Reported role / Función relatada | Pending / Pendiente |
+| --- | --- | --- |
+| Cisco 4500 (historical router) | Principal links / Enlaces principales (T1) | Exact variants, locations, modules, IOS, interfaces, routing and circuit rates. / Variantes, ubicaciones, módulos, IOS, interfaces, enrutamiento y capacidades. |
+| Cisco MC3810 multiservice access concentrator | Institutional nodes, VoIP and connection with existing PBXs using FXS/FXO (T1). / Nodos institucionales, VoIP y conexión con centrales telefónicas mediante FXS/FXO (T1). | Sites, module/port counts, DSP, IOS, codecs, signaling, dial plan, QoS and specific PBX interconnection. / Sedes, módulos y puertos, DSP, IOS, códecs, señalización, plan de numeración, QoS y conexión específica a PBX. |
+
+Manufacturer references: M1–M3 in the [bibliography](../publications/references.md). / Referencias técnicas del fabricante: M1–M3 en la bibliografía.
 
 ## Per-node record / Ficha por nodo
 
@@ -35,6 +44,8 @@ Copy this template for each dated node or campus. / Copiar esta ficha para cada 
 | Router, switch, server and OS / Router, switch, servidor y SO | Unknown / Pendiente |
 | Routing, addressing and interfaces / Enrutamiento, direccionamiento e interfaces | Unknown / Pendiente |
 | Services and management / Servicios y administración | Unknown / Pendiente |
+| Voice interfaces, PBX integration and telephone signaling / Interfaces de voz, integración PBX y señalización telefónica | Unknown / Pendiente |
+| Dial plan, codec and QoS / Plan de numeración, códec y QoS | Unknown / Pendiente |
 | Original document or participant account / Documento original o testimonio | Unknown / Pendiente |
 | Verification and publication permission / Verificación y permiso de publicación | Unknown / Pendiente |
 
