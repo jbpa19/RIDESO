@@ -53,6 +53,14 @@ Según T1, el direccionamiento institucional distribuyó grupos de direcciones p
 
 See [addressing model](ip-addressing.md) for institutional address pools, central nodes, and the conceptual proxy-to-NAT Internet access flow. / Consultar [modelo de direccionamiento](ip-addressing.md) para distinguir los grupos institucionales, nodos centrales y el flujo conceptual proxy-NAT de acceso a Internet.
 
+## Institutional network services / Servicios de red institucionales
+
+The participant's account (T1) identifies web servers, electronic mail and FTP at some nodes in addition to the previously described proxy, NAT and VoIP infrastructure. Specific site distribution, servers, software, versions, and dates are not yet established; the qualified scope for FTP is some nodes, not the entire network.
+
+El testimonio del participante (T1) identifica servidores web, correo electrónico y FTP en algunos nodos, además de la infraestructura de proxy, NAT y VoIP anteriormente descrita. Quedan pendientes la distribución por sede, equipos, programas, versiones y fechas; FTP se documenta únicamente para algunos nodos y no toda la red.
+
+See [institutional network services](network-services.md) for the historical service catalog. / Consultar [servicios de red institucionales](network-services.md) para el catálogo histórico de servicios.
+
 ## Conceptual reconstruction / Reconstrucción conceptual
 
 The following diagram groups documented components and the intended scope. Dotted lines are conceptual relationships, not confirmed physical circuits, routing paths or a star topology.
