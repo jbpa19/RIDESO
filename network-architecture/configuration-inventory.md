@@ -53,6 +53,16 @@ See [routing model](routing.md). Per-node configurations remain unverified. / Ve
 
 See [IP addressing model](ip-addressing.md). No actual public IPv4 values are published. / Ver [modelo de direccionamiento IP](ip-addressing.md). No se publican valores reales de IPv4 pública.
 
+## Project-level service record / Registro de servicios a nivel del proyecto
+
+| Service / Servicio | Reported scope / Alcance relatado | Pending / Pendiente |
+| --- | --- | --- |
+| Web servers / Servidores web | Used within the network (T1) / Utilizados en la red (T1) | Sites, software, versions, OS, hosting and dates / Sedes, software, versiones, SO, alojamiento y fechas |
+| Electronic mail / Correo electrónico | Provided within the network (T1) / Disponible en la red (T1) | Sites, mail platform, domain arrangements and dates / Sedes, plataforma, dominios y fechas |
+| FTP | Some nodes only (T1) / Solo algunos nodos (T1) | Sites, software, account/access policy, dates / Sedes, software, política de acceso y fechas |
+
+For more detail, see the [services catalog](network-services.md). / Para más información, consultar el [catálogo de servicios](network-services.md).
+
 ## Per-node record / Ficha por nodo
 
 Copy this template for each dated node or campus. / Copiar esta ficha para cada nodo o sede con fecha.
