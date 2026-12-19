@@ -12,7 +12,7 @@ José Bernardo Peña Arcila was National Coordinator (1995–2001) and, accordin
 
 ## Connectivity evolution
 
-The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending. His account identifies Cisco 4500 routers for the principal links and Cisco MC3810 multiservice concentrators at institutional nodes, integrating VoIP with existing PBXs using FXS/FXO interfaces. RIP and static routing were used; BGP was tested according to participant testimony, not established as production routing. The Cisco IOS 12 family is recalled, along with institution-specific private address groups from 10.0.0.0 and public IPv4 addresses only at FUNDANDINA Caracas, FUNDANDINA San Cristóbal and IUT de La Victoria. Local institutional proxies used Squid and, in some nodes, Microsoft Proxy Server on Windows NT. NAT at central nodes completed the reported Internet access model. Exact allocations and configuration details are not yet recovered.
+The project combined telecommunications technologies to interconnect institutes and university colleges. According to Peña Arcila's technical account, Internet access initially used VSAT with Dr. Dumar Ramírez and later a CANTV connection. Dates and specific circuit details remain pending. His account identifies Cisco 4500 routers for the principal links and Cisco MC3810 multiservice concentrators at institutional nodes, integrating VoIP with existing PBXs using FXS/FXO interfaces. RIP and static routing were used; BGP was tested according to participant testimony, not established as production routing. The Cisco IOS 12 family is recalled, along with institution-specific private address groups from 10.0.0.0 and public IPv4 addresses only at FUNDANDINA Caracas, FUNDANDINA San Cristóbal and IUT de La Victoria. Local institutional proxies used Squid and, in some nodes, Microsoft Proxy Server on Windows NT. NAT at central nodes completed the reported Internet access model. Web servers and electronic mail were also provided, with FTP at some nodes according to the participant's account. Exact allocations and configuration details are not yet recovered.
 
 ## Historical and technical archive
 
@@ -24,6 +24,7 @@ The project combined telecommunications technologies to interconnect institutes 
 | [Voice and PBX integration](network-architecture/voice-integration.md) | Cisco equipment and functional telephony model |
 | [Routing architecture](network-architecture/routing.md) | RIP, static routing and documented BGP testing |
 | [IPv4 addressing](network-architecture/ip-addressing.md) | Private institutional addressing, public-IP central nodes, local proxy and central NAT |
+| [Network services](network-architecture/network-services.md) | Web, email, FTP, proxy, NAT and VoIP service catalog |
 | [Configuration inventory](network-architecture/configuration-inventory.md) | Template for recovering actual historical configurations |
 | [Publications and references](publications/references.md) | Academic sources, professional records and participant testimony |
 
