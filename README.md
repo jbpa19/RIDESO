@@ -20,6 +20,7 @@ The author's Caracas 2008 UPEL conference paper identifies 28 institutions in it
 
 | Section | Contents |
 | --- | --- |
+| [Contributions and results](history/contributions-and-results.md) | Reported achievements, estimated laboratory reach and evidence limits |
 | [History](history/historical-timeline.md) | Dated milestones and unresolved questions |
 | [Leadership](leadership/founders.md) | Founders and contributors |
 | [WAN architecture](network-architecture/README.md) | Documented baseline and conceptual diagram |
