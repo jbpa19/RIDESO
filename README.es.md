@@ -20,6 +20,7 @@ La ponencia del autor presentada en el Congreso de Investigación en Educación 
 
 | Sección | Contenido |
 | --- | --- |
+| [Aportes y resultados](history/contributions-and-results.md) | Logros relatados, estimación de laboratorios y límites de las evidencias |
 | [Cronología](history/historical-timeline.md) | Hitos fechados y preguntas pendientes |
 | [Liderazgo](leadership/founders.md) | Fundadores y colaboradores |
 | [Arquitectura WAN](network-architecture/README.md) | Base documental y diagrama conceptual |
