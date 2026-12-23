@@ -27,6 +27,10 @@ Debian GNU/Linux is identified by Peña Arcila as the Linux distribution used fo
 
 Peña Arcila identifica Debian GNU/Linux como la distribución Linux utilizada en los servidores de RIDESO (T1). También recuerda Windows NT como plataforma anfitriona de Microsoft Proxy Server en algunos nodos locales. Aún no se han determinado las versiones de Debian o Windows NT por sede ni la asignación de servicios a cada sistema, salvo la asociación indicada de Proxy Server.
 
+### Introduction of Linux / Introducción de Linux
+
+Peña Arcila remembers this period as the beginning of Linux adoption as an alternative to the Novell and Microsoft Windows environments in use at the time. He recalls Windows NT and tentatively Windows 3.11; the exact Novell product, deployments and chronology are not established (T1). The preceding server inventory identifies Debian and Windows NT without asserting a wholesale migration or assigning Windows 3.11 to server roles. / Peña Arcila recuerda esta etapa como el inicio de la adopción de Linux como alternativa a los entornos Novell y Microsoft Windows utilizados en esa época. Recuerda Windows NT y, con incertidumbre, Windows 3.11; el producto Novell exacto, despliegues y cronología no están establecidos (T1). El inventario anterior identifica Debian y Windows NT sin afirmar una migración completa ni atribuir a Windows 3.11 funciones de servidor.
+
 ## Network monitoring / Monitoreo de red
 
 Peña Arcila recalls MRTG (Multi Router Traffic Grapher) as the monitoring tool (T1; name interpreted from “MRGT”). The [MRTG project documentation](https://oss.oetiker.ch/mrtg/) describes network-interface traffic monitoring and graphical reporting using SNMP-capable devices (M7). This describes product capability, not evidence of the actual RIDESO polling protocol or configuration. Historical versions, monitored interfaces, deployment sites, polling intervals and configuration files remain unknown.
