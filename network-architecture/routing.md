@@ -4,24 +4,26 @@
 
 ## Historical evidence / Evidencia histórica
 
-José Bernardo Peña Arcila reports that RIDESO used RIP and static routing and conducted BGP tests (T1). These details are participant testimony; original configuration records are not yet available. The same testimony identifies Cisco IOS 12 and institution-specific private address groups from 10.0.0.0; exact releases and subnet masks remain unknown. / José Bernardo Peña Arcila relata que RIDESO utilizó RIP y enrutamiento estático y realizó pruebas con BGP (T1). Estos detalles proceden del testimonio del participante; aún no se dispone de archivos de configuración originales. El mismo testimonio identifica Cisco IOS 12 y grupos privados por institución procedentes de 10.0.0.0; siguen pendientes versiones exactas y máscaras.
+José Bernardo Peña Arcila reports that RIDESO used RIP and static routing and conducted BGP tests (T1). The participant testimony is now complemented by four recovered configuration files (S5), two declaring RIP and two declaring IGRP. The same testimony identifies Cisco IOS 12 and institution-specific private address groups from 10.0.0.0; the recovered files declare IOS 12.1, while exact deployment-wide releases and subnet allocations remain unverified. / José Bernardo Peña Arcila relata que RIDESO utilizó RIP y enrutamiento estático y realizó pruebas con BGP (T1). El testimonio se complementa ahora con cuatro archivos de configuración recuperados (S5), dos con declaraciones RIP y dos con declaraciones IGRP. El mismo testimonio identifica Cisco IOS 12 y grupos privados por institución procedentes de 10.0.0.0; los archivos recuperados declaran IOS 12.1, pero las versiones y asignaciones de subred de todo el despliegue no se han verificado.
 
 | Technology / Tecnología | Reported status / Estado relatado | General technical role / Función técnica general |
 | --- | --- | --- |
-| RIP | Used / Utilizado | Exchange of routing information within a routed network / Intercambio de información de rutas dentro de una red enrutada |
+| RIP | Recalled use; configured in two recovered files (S5) / Uso relatado; configurado en dos archivos recuperados (S5) | Exchange of routing information within a routed network / Intercambio de información de rutas dentro de una red enrutada |
+| IGRP | Configured in two recovered files (S5); operational stage and scope not established / Configurado en dos archivos recuperados (S5); etapa operativa y alcance no establecidos | Interior routing / Enrutamiento interior |
 | Static routing / Enrutamiento estático | Used / Utilizado | Manually configured paths / Rutas definidas manualmente |
 | BGP | Tested; production use not established / Probado; uso operativo no establecido | Inter-autonomous-system routing, or testing of BGP mechanisms / Enrutamiento entre sistemas autónomos o pruebas de los mecanismos de BGP |
 
 Technical references R1–R4 describe the protocols and general configuration concepts. They do not identify the exact historical configuration or RIP/BGP version. / Las referencias R1–R4 describen los protocolos y conceptos generales de configuración, no identifican configuraciones históricas ni versiones exactas.
 
-See also [IP addressing](ip-addressing.md). / Ver también [direccionamiento IP](ip-addressing.md).
+See also [recovered configuration evidence](recovered-configurations.md) and [IP addressing](ip-addressing.md). / Ver también [evidencia de configuraciones recuperadas](recovered-configurations.md) y [direccionamiento IP](ip-addressing.md).
 
 ## Functional classification / Clasificación funcional
 
 ```mermaid
 flowchart TB
     W["RIDESO WAN — routing / Enrutamiento"]
-    W --> D["RIP — used / utilizado"]
+    W --> D["RIP — configured / configurado (S5)"]
+    W --> I["IGRP — configured / configurado (S5)"]
     W --> S["Static routes / Rutas estáticas — usadas"]
     W -.-> T["BGP — tested / pruebas"]
 ```
