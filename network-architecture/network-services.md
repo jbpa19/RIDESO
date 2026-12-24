@@ -13,7 +13,7 @@ José Bernardo Peña Arcila identifies Apache HTTP Server and Microsoft Internet
 | FTP | Reported at some nodes only / Relatado solo en algunos nodos | File transfer / Transferencia de archivos |
 | Proxy | Squid; Microsoft Proxy Server on Windows NT in some local nodes / Squid; Microsoft Proxy Server sobre Windows NT en algunos nodos locales | Proxy for Internet access / Intermediación de acceso a Internet |
 | NAT | Central nodes / Nodos centrales | IP address translation / Traducción de direcciones IP |
-| Voice / Voz | Cisco MC3810 with FXS/FXO, VoIP and PBX integration / Cisco MC3810 con FXS/FXO, VoIP e integración PBX | Telephony integration / Integración telefónica |
+| Voice / Voz | Cisco MC3810 with FXS/FXO, VoIP; PBX integration achieved at four institutions, restricted calls (T1) / Cisco MC3810 con FXS/FXO, VoIP; integración de centrales en cuatro instituciones, llamadas restringidas (T1) | Telephony integration / Integración telefónica |
 | DNS | BIND (T1) | Name resolution / Resolución de nombres |
 | Monitoring / Monitoreo | MRTG (T1; interpreted from the participant's spelling “MRGT”) / MRTG (T1; interpretación de la grafía «MRGT») | Traffic-load graphs for network links / Gráficos de carga de tráfico en enlaces |
 
