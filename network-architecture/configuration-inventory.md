@@ -28,7 +28,7 @@ Project-level recollections must not be copied into the node-specific record unl
 | Equipment / Equipo | Reported role / Función relatada | Pending / Pendiente |
 | --- | --- | --- |
 | Cisco 4500 (historical router) | Principal links / Enlaces principales (T1) | Exact variants, locations, modules, exact IOS release, interfaces, routing and circuit rates. / Variantes, ubicaciones, módulos, versión IOS exacta, interfaces, enrutamiento y capacidades. |
-| Cisco MC3810 multiservice access concentrator | Institutional nodes, VoIP and connection with existing PBXs using FXS/FXO (T1). / Nodos institucionales, VoIP y conexión con centrales telefónicas mediante FXS/FXO (T1). | Sites, module/port counts, DSP, exact IOS release, codecs, signaling, dial plan, QoS and specific PBX interconnection. / Sedes, módulos y puertos, DSP, versión IOS exacta, códecs, señalización, plan de numeración, QoS y conexión específica a PBX. |
+| Cisco MC3810 multiservice access concentrator | Institutional nodes with VoIP and FXS/FXO; PBX integration achieved at four institutions, with restricted calls (T1). / Nodos institucionales con VoIP y FXS/FXO; integración de centrales lograda en cuatro instituciones, con llamadas restringidas (T1). | Sites, module/port counts, DSP, exact IOS release, codecs, signaling, dial plan, QoS and specific PBX interconnection. / Sedes, módulos y puertos, DSP, versión IOS exacta, códecs, señalización, plan de numeración, QoS y conexión específica a PBX. |
 
 Manufacturer references: M1–M3 in the [bibliography](../publications/references.md). / Referencias técnicas del fabricante: M1–M3 en la bibliografía.
 
