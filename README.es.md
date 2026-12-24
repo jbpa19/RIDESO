@@ -25,10 +25,11 @@ La ponencia del autor presentada en el Congreso de Investigación en Educación 
 | [Liderazgo](leadership/founders.md) | Fundadores y colaboradores |
 | [Arquitectura WAN](network-architecture/README.md) | Base documental y diagrama conceptual |
 | [Integración de voz y centrales telefónicas](network-architecture/voice-integration.md) | Equipos Cisco y modelo funcional de telefonía |
-| [Arquitectura de enrutamiento](network-architecture/routing.md) | RIP, rutas estáticas y pruebas con BGP |
+| [Arquitectura de enrutamiento](network-architecture/routing.md) | RIP, IGRP, rutas estáticas relatadas y pruebas con BGP |
 | [Direccionamiento IPv4](network-architecture/ip-addressing.md) | Grupos privados institucionales, nodos centrales con IP pública, proxy local y NAT central |
 | [Servicios de red](network-architecture/network-services.md) | Catálogo de web, correo, FTP, DNS (BIND), proxy, NAT, VoIP y monitoreo MRTG |
 | [Inventario institucional](network-architecture/institutional-inventory.md) | 28 instituciones históricas y sus sedes, con contexto del presupuesto de 2001 y diagnóstico de 2003 |
+| [Evidencia de configuraciones recuperadas](network-architecture/recovered-configurations.md) | Cuatro archivos Cisco IOS 12.1: Frame Relay, LMI ANSI, subinterfaces multipunto, RIP e IGRP; hallazgos depurados |
 | [Inventario de configuración](network-architecture/configuration-inventory.md) | Plantilla para recuperar las configuraciones históricas reales |
 | [Publicaciones y referencias](publications/references.md) | Fuentes académicas, registros profesionales y testimonios |
 
