@@ -22,7 +22,7 @@ Source / Fuente: S2.
 
 ## Institutional coordinators / Coordinadores institucionales
 
-According to Peña Arcila (T1), technical training was directed to coordinators rather than delivered en masse because of limited funding. The coordinators were responsible for transferring knowledge to their respective institutions. Individual identities, attendance records and local training outcomes remain to be recovered. / Según Peña Arcila (T1), la capacitación técnica se dirigió a los coordinadores debido a las limitaciones presupuestarias que impedían la formación masiva. Los coordinadores tenían la responsabilidad de difundir los conocimientos en sus respectivas instituciones. Quedan pendientes las identidades, registros de asistencia y resultados de la formación local.
+According to Peña Arcila (T1), each institution's director appointed its technical coordinator. Technical training was directed to coordinators rather than delivered en masse because of limited funding. The coordinators were responsible for transferring knowledge to their respective institutions. Individual identities, attendance records and local training outcomes remain to be recovered. / Según Peña Arcila (T1), el director de cada institución nombraba a su coordinador técnico. La capacitación técnica se dirigió a los coordinadores debido a las limitaciones presupuestarias que impedían la formación masiva. Los coordinadores tenían la responsabilidad de difundir los conocimientos en sus respectivas instituciones. Quedan pendientes las identidades, registros de asistencia y resultados de la formación local.
 
 ## Acknowledgements / Reconocimientos
 
