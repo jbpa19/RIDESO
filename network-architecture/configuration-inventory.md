@@ -36,7 +36,8 @@ Manufacturer references: M1–M3 in the [bibliography](../publications/reference
 
 | Method / Método | Reported status / Estado relatado | Pending / Pendiente |
 | --- | --- | --- |
-| RIP | Operational use / Uso operativo (T1) | Version, interfaces, networks, timers, redistribution and dates / Versión, interfaces, redes, temporizadores, redistribución y fechas |
+| RIP | Operational use recalled (T1); configured in two recovered files (S5) / Uso operativo relatado (T1); configurado en dos archivos recuperados (S5) | Version, interfaces, networks, timers, redistribution and dates / Versión, interfaces, redes, temporizadores, redistribución y fechas |
+| IGRP | Configured in two recovered files (S5) / Configurado en dos archivos recuperados (S5) | Dates, operational status and relationship to RIP / Fechas, estado operativo y relación con RIP |
 | Static routing / Enrutamiento estático | Operational use / Uso operativo (T1) | Prefixes, next hops, default routing and administrative distances / Prefijos, saltos siguientes, rutas por defecto y distancias administrativas |
 | BGP | Tests only; no verified production deployment / Pruebas; sin despliegue operativo verificado (T1) | Test topology, BGP version, ASN, peer roles, policies, objective, observations and dates / Topología de prueba, versión, ASN, vecinos, políticas, objetivo, observaciones y fechas |
 
@@ -46,7 +47,7 @@ See [routing model](routing.md). Per-node configurations remain unverified. / Ve
 
 | Field / Campo | Reported value / Valor relatado | Pending / Pendiente |
 | --- | --- | --- |
-| Cisco software / Software Cisco | IOS 12 (T1) | Exact release/train and per-device assignment / Versión y rama exactas y asignación por equipo |
+| Cisco software / Software Cisco | IOS 12 (T1); IOS 12.1 declared in four recovered files (S5) / IOS 12 (T1); IOS 12.1 declarado en cuatro archivos recuperados (S5) | Exact release/train and per-device assignment / Versión y rama exactas y asignación por equipo |
 | Institutional private IPv4 / IPv4 privada institucional | Separate address groups from 10.0.0.0, within RFC 1918 10.0.0.0/8 (T1, R5) / Grupos separados procedentes de 10.0.0.0, dentro del bloque privado RFC 1918 | Subnet lengths, actual allocations, interface and WAN transit addressing / Longitudes de subred, asignaciones reales, direcciones de interfaces y tránsito WAN |
 | Public IPv4 / IPv4 pública | FUNDANDINA Caracas, FUNDANDINA San Cristóbal, IUT de La Victoria (T1) | Dates, assigned prefixes, provider and exact border configuration / Fechas, prefijos asignados, proveedor y configuración de borde |
 | Internet egress / Salida a Internet | Local Squid and, in some nodes, Microsoft Proxy Server on Windows NT; central NAT (T1) / Squid y, en algunos nodos, Microsoft Proxy Server sobre Windows NT; NAT central (T1) | Squid OS, exact software versions, configuration and NAT mode; exact rules and dates / SO de Squid, versiones específicas, configuración y modalidad NAT; reglas exactas y fechas |
@@ -65,6 +66,10 @@ See [IP addressing model](ip-addressing.md). No actual public IPv4 values are pu
 | Network monitoring / Monitoreo de red | MRTG (T1; “MRGT” interpreted as MRTG) / MRTG (T1; «MRGT» interpretado como MRTG) | Versions, polling protocol, interfaces, intervals, host OS, location and dates / Versiones, protocolo de consulta, interfaces, intervalos, SO, ubicación y fechas |
 
 For more detail, see the [services catalog](network-services.md). / Para más información, consultar el [catálogo de servicios](network-services.md).
+
+## Recovered files / Archivos recuperados
+
+See [sanitized configuration findings](recovered-configurations.md) (S5) for the four recovered files and evidence of Frame Relay, ANSI LMI, multipoint DLCIs, RIP and IGRP. / Ver [hallazgos de configuración depurados](recovered-configurations.md) (S5) para los cuatro archivos recuperados y evidencia de Frame Relay, LMI ANSI, DLCI multipunto, RIP e IGRP.
 
 ## Per-node record / Ficha por nodo
 
