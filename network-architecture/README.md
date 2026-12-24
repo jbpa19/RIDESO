@@ -101,6 +101,10 @@ flowchart LR
 
 The recovered 2008 Caracas conference paper identifies the 28 institutions and multiple campuses in its scope. See the [historical institutional inventory](institutional-inventory.md) for the list and the distinction between the 2001 budget, 2003 diagnostic and 2008 proposal. / La ponencia recuperada de Caracas de 2008 nombra las 28 instituciones y varias sedes de su ámbito. Consultar el [inventario institucional histórico](institutional-inventory.md) para el listado y la distinción entre el presupuesto de 2001, el diagnóstico de 2003 y la propuesta de 2008.
 
+## Recovered router configuration evidence / Evidencia de configuraciones recuperadas
+
+Four participant-supplied files (S5) declare IOS 12.1. Maracay2008.TXT and Merida2008.TXT contain Frame Relay encapsulation, ANSI LMI, multipoint subinterfaces with two DLCI statements each and RIP. maracay10.txt and merida12.txt contain IGRP, without an explicit Frame Relay command in the supplied text. See [sanitized findings](recovered-configurations.md). Operational status, exact sites and chronology remain to be established. / Cuatro archivos aportados por el participante (S5) declaran IOS 12.1. Maracay2008.TXT y Merida2008.TXT contienen encapsulamiento Frame Relay, LMI ANSI, subinterfaces multipunto con dos declaraciones DLCI por archivo y RIP. maracay10.txt y merida12.txt contienen IGRP, sin comando explícito Frame Relay en el texto aportado. Consultar [hallazgos depurados](recovered-configurations.md). Quedan pendientes el estado operativo, las sedes exactas y fechas.
+
 ## Technical recovery / Recuperación técnica
 
 Use the [configuration inventory](configuration-inventory.md) to record dated evidence for actual links, equipment and services. The final architecture should show separate views for each historical period, rather than combine different deployments into one inferred topology.
