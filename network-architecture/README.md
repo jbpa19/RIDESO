@@ -29,9 +29,9 @@ Fuente: T1. No se afirma que todas las instituciones utilizaran todas las tecnol
 
 ## Network equipment and telephony / Equipamiento e integración telefónica
 
-According to the first-person technical account (T1), principal network links used Cisco 4500 routers. Institutional nodes used Cisco MC3810 multiservice access concentrators equipped with FXS/FXO interfaces, integrating VoIP and institutional telephone exchanges (PBXs). Peña Arcila recalls Cisco IOS 12; exact per-device releases, hardware locations, quantities, port counts and circuit configurations remain pending.
+According to the first-person technical account (T1), principal network links used Cisco 4500 routers. Institutional nodes used Cisco MC3810 multiservice access concentrators equipped with FXS/FXO interfaces, supporting VoIP and institutional telephone exchange (PBX) integration; actual PBX integration was achieved at only four institutions (T1). Peña Arcila recalls Cisco IOS 12; exact per-device releases, hardware locations, quantities, port counts and circuit configurations remain pending.
 
-Según el testimonio técnico (T1), los enlaces principales empleaban routers Cisco 4500. Los nodos institucionales utilizaban concentradores multiservicio Cisco MC3810, con interfaces FXS/FXO para VoIP e integración con las centrales telefónicas (PBX) de las instituciones. Peña Arcila recuerda Cisco IOS 12; quedan pendientes las versiones específicas por equipo, ubicaciones, cantidades, número de puertos y configuraciones de circuitos.
+Según el testimonio técnico (T1), los enlaces principales empleaban routers Cisco 4500. Los nodos institucionales utilizaban concentradores multiservicio Cisco MC3810, con interfaces FXS/FXO para VoIP y capacidad de integración con centrales telefónicas (PBX); la integración efectiva de centrales se logró solamente en cuatro instituciones (T1). Peña Arcila recuerda Cisco IOS 12; quedan pendientes las versiones específicas por equipo, ubicaciones, cantidades, número de puertos y configuraciones de circuitos.
 
 Cisco's historical product documentation (M1–M3) corroborates the equipment's technical capabilities, not the specific RIDESO installation. / La documentación histórica del fabricante (M1–M3) respalda las capacidades técnicas de los equipos, no su instalación específica en RIDESO.
 
