@@ -25,10 +25,11 @@ The author's Caracas 2008 UPEL conference paper identifies 28 institutions in it
 | [Leadership](leadership/founders.md) | Founders and contributors |
 | [WAN architecture](network-architecture/README.md) | Documented baseline and conceptual diagram |
 | [Voice and PBX integration](network-architecture/voice-integration.md) | Cisco equipment and functional telephony model |
-| [Routing architecture](network-architecture/routing.md) | RIP, static routing and documented BGP testing |
+| [Routing architecture](network-architecture/routing.md) | RIP, IGRP, recalled static routing and BGP testing |
 | [IPv4 addressing](network-architecture/ip-addressing.md) | Private institutional addressing, public-IP central nodes, local proxy and central NAT |
 | [Network services](network-architecture/network-services.md) | Web, email, FTP, DNS (BIND), proxy, NAT, VoIP and MRTG monitoring |
 | [Institutional inventory](network-architecture/institutional-inventory.md) | 28 historical institutions and their named campuses, with 2001 budget and 2003 diagnostic context |
+| [Recovered configuration evidence](network-architecture/recovered-configurations.md) | Four Cisco IOS 12.1 files: Frame Relay, ANSI LMI, multipoint subinterfaces, RIP and IGRP; sanitized findings |
 | [Configuration inventory](network-architecture/configuration-inventory.md) | Template for recovering actual historical configurations |
 | [Publications and references](publications/references.md) | Academic sources, professional records and participant testimony |
 
