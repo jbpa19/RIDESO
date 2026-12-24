@@ -8,6 +8,10 @@ José Bernardo Peña Arcila recalls that RIDESO's principal links used Cisco 450
 
 José Bernardo Peña Arcila recuerda que los enlaces principales de RIDESO utilizaban routers Cisco 4500 y los nodos institucionales equipos Cisco MC3810 con puertos FXS y FXO para VoIP e integración con centrales telefónicas institucionales (T1).
 
+## Actual PBX integration scope / Alcance real de integración de centrales
+
+Peña Arcila clarified on December 23, 2026 (T1) that only four institutions successfully connected their institutional PBXs to the voice infrastructure. He recalls Ericsson (spelled “Ericson” in the recollection) and another manufacturer whose name is not remembered. Some institutions lacked PBXs, others had obsolete systems, and technical support was unavailable. Calls were restricted; exact dialing permissions, charging arrangements, locations, models and dates are unknown. The number four refers to the actual PBX integrations, not the total number of VoIP-capable nodes or all voice endpoints. / Peña Arcila aclaró el 23 de diciembre de 2026 (T1) que solamente cuatro instituciones conectaron sus centrales telefónicas a la infraestructura de voz. Recuerda Ericsson (escrito «Ericson» en el testimonio) y otra marca cuyo nombre no recuerda. Algunas instituciones carecían de centrales, otras tenían equipos obsoletos y no se disponía de servicio técnico. Las llamadas tenían restricciones; se desconocen los permisos de marcación exactos, condiciones tarifarias, sedes, modelos y fechas. La cifra de cuatro corresponde a la integración efectiva de centrales, no al número total de nodos con capacidad VoIP ni de terminales de voz.
+
 ## Functional model / Modelo funcional
 
 The diagram represents equipment roles, not verified physical paths, site assignments or exact wiring. / El diagrama representa funciones de equipos, no trayectos físicos, asignaciones por sede ni cableado verificado.
@@ -16,7 +20,7 @@ The diagram represents equipment roles, not verified physical paths, site assign
 flowchart TB
     W["Principal WAN links / Enlaces principales<br/>Cisco 4500"]
     M["Institutional node / Nodo institucional<br/>Cisco MC3810"]
-    P["Existing institutional PBX / Central telefónica institucional"]
+    P["Compatible PBX / Central compatible<br/>Integrated at 4 institutions / Integrada en 4 instituciones"]
     D["Institutional data network / Red de datos institucional"]
     W -.->|"WAN • logical relationship"| M
     M ---|"Compatible FXS / FXO analog interfaces"| P
@@ -40,7 +44,7 @@ The recalled software family is Cisco IOS 12 (T1); the precise MC3810 release an
 ## Configuration details to recover / Datos de configuración pendientes
 
 - Sites, model variants, interface modules and circuit capacities. / Sedes, variantes, módulos y capacidades.
-- PBX manufacturer, analog port assignments, signaling and dialing plan. / Fabricante de PBX, asignación de puertos analógicos, señalización y plan de numeración.
+- PBX manufacturers (Ericsson recalled; second manufacturer unknown), specific models, analog port assignments, signaling and dialing plan. / Fabricantes de PBX (se recuerda Ericsson; segunda marca desconocida), modelos específicos, asignación de puertos analógicos, señalización y plan de numeración.
 - Exact IOS 12 release, voice codecs, DSPs, routing and QoS parameters. / Versión exacta de IOS 12, códecs, DSP, enrutamiento y parámetros QoS.
 - Original configuration records and permission to publish sanitized excerpts. / Registros originales y autorización para publicar extractos depurados.
 
