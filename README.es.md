@@ -8,7 +8,7 @@ RIDESO fue una iniciativa venezolana de conectividad para la educación superior
 
 ## Liderazgo histórico
 
-José Bernardo Peña Arcila fue coordinador nacional (1995–2001) y, según su propio testimonio, miembro fundador y asesor (2001–2017). Durante la etapa RIU participó como asesor en calidad de miembro fundador. El Dr. Dumar Ramírez colaboró en la construcción y desarrollo de RIDESO. Su relato histórico identifica a Roberto Saettone como coordinador nacional de RIU.
+José Bernardo Peña Arcila fue coordinador nacional de RIDESO (17 de septiembre de 1995–31 de diciembre de 2001). Según su cronología profesional conciliada, colaboró posteriormente como miembro fundador y asesor técnico de RIU de manera no periódica (2002–2017). El Dr. Dumar Ramírez colaboró en la construcción y desarrollo de RIDESO. Su relato histórico identifica a Roberto Saettone como coordinador nacional de RIU.
 
 ## Evolución de la conectividad
 
