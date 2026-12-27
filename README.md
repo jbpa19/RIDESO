@@ -8,7 +8,7 @@ RIDESO was a Venezuelan higher education networking initiative. Historical sourc
 
 ## Historical leadership
 
-José Bernardo Peña Arcila was National Coordinator (1995–2001) and, according to his account, Founding Member and Advisor (2001–2017). During the RIU stage he participated as a founding advisor. Dr. Dumar Ramírez contributed to the construction and development of RIDESO. His historical account identifies Roberto Saettone as national coordinator of RIU.
+José Bernardo Peña Arcila was National Coordinator of RIDESO (17 September 1995–31 December 2001). According to his reconciled professional chronology, he subsequently collaborated as a founding member and technical advisor of RIU on a non-periodic basis (2002–2017). Dr. Dumar Ramírez contributed to the construction and development of RIDESO. His historical account identifies Roberto Saettone as national coordinator of RIU.
 
 ## Connectivity evolution
 
