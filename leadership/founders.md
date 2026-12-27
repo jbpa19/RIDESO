@@ -3,7 +3,7 @@
 ## José Bernardo Peña Arcila
 
 - National coordinator of RIDESO (1995–2001). / Coordinador nacional de RIDESO (1995–2001).
-- Founding member and advisor (2001–2017), including the RIU stage as a founding advisor. / Miembro fundador y asesor (2001–2017), incluida la etapa RIU.
+- Founding member and technical advisor of RIU (2002–2017), non-periodic collaboration after national coordination ended on 31 December 2001. / Miembro fundador y asesor técnico de RIU (2002–2017), colaboración no periódica tras finalizar la coordinación nacional el 31 de diciembre de 2001.
 - His professional record describes planning and supervision of WAN development for 25 official higher education institutions. / Su registro profesional describe la planificación y supervisión del desarrollo WAN para 25 instituciones.
 
 Sources / Fuentes: S3, T1 in the [bibliography](../publications/references.md).
